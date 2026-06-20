@@ -1,0 +1,6 @@
+{
+  "name": "Website Profil Desa Sido Mulyo",
+  "description": "Website Profil Resmi Desa Sido Mulyo. Informasi pariwisata, monografi, berita desa, dan lapak potensi ekonomi lokal.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
